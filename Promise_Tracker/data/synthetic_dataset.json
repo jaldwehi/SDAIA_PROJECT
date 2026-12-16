@@ -1,0 +1,1312 @@
+{
+  "project": "Promise Tracker",
+  "version": "1.0",
+  "total_records": 100,
+  "splits": {
+    "development": 70,
+    "validation": 15,
+    "test": 15
+  },
+  "records": [
+    {
+      "id": "PT-043",
+      "conversation": "ME: متى ما اكتملت البيانات، ببدأ التحليل.",
+      "language": "ar",
+      "expected": {
+        "category": "conditional",
+        "owner": "ME",
+        "action": "Action by ME depends on a stated condition",
+        "deadline": null,
+        "condition": "متى ما اكتملت البيانات"
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-042",
+      "conversation": "ME: If the budget is approved, I’ll make the booking.",
+      "language": "en",
+      "expected": {
+        "category": "conditional",
+        "owner": "ME",
+        "action": "Action by ME depends on a stated condition",
+        "deadline": null,
+        "condition": "If the budget is approved"
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-092",
+      "conversation": "OTHER: Could you possibly follow up? ME: I’ll see.",
+      "language": "en",
+      "expected": {
+        "category": "ambiguous",
+        "owner": "UNCERTAIN",
+        "action": "Intent or ownership is unclear; do not assume a commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-010",
+      "conversation": "OTHER: أرسلي الملخص. ME: أبشري، برسله لك بكرة الصباح.",
+      "language": "ar",
+      "expected": {
+        "category": "clear_commitment",
+        "owner": "ME",
+        "action": "Explicit action accepted or stated by ME",
+        "deadline": "بكرة الصباح",
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-066",
+      "conversation": "OTHER: I’ll upload the files after the meeting.",
+      "language": "en",
+      "expected": {
+        "category": "other_person_only",
+        "owner": "OTHER",
+        "action": "Commitment belongs to OTHER, not ME",
+        "deadline": "after the meeting",
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-051",
+      "conversation": "ME: أنا أكتب التقرير وأنت راجع الأرقام.",
+      "language": "ar",
+      "expected": {
+        "category": "shared_task",
+        "owner": "ME",
+        "action": "Shared work; ME's portion is identified",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-002",
+      "conversation": "OTHER: أحتاج النسخة النهائية اليوم. ME: براجعها وأرسلها لك اليوم.",
+      "language": "ar",
+      "expected": {
+        "category": "clear_commitment",
+        "owner": "ME",
+        "action": "Explicit action accepted or stated by ME",
+        "deadline": "today",
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-071",
+      "conversation": "OTHER: أنا أرسل الدعوة للمشاركين.",
+      "language": "ar",
+      "expected": {
+        "category": "other_person_only",
+        "owner": "OTHER",
+        "action": "Commitment belongs to OTHER, not ME",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-016",
+      "conversation": "OTHER: The document has errors. ME: I’ll correct it.",
+      "language": "en",
+      "expected": {
+        "category": "commitment_no_deadline",
+        "owner": "ME",
+        "action": "Action explicitly undertaken by ME; no deadline stated",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-079",
+      "conversation": "ME: ممكن نناقش الفكرة في الاجتماع القادم؟",
+      "language": "ar",
+      "expected": {
+        "category": "no_commitment",
+        "owner": "NONE",
+        "action": "No actionable commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-074",
+      "conversation": "ME: The report was useful. Thanks for sharing.",
+      "language": "en",
+      "expected": {
+        "category": "no_commitment",
+        "owner": "NONE",
+        "action": "No actionable commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-011",
+      "conversation": "ME: I’ll confirm the attendance list tomorrow.",
+      "language": "en",
+      "expected": {
+        "category": "clear_commitment",
+        "owner": "ME",
+        "action": "Explicit action accepted or stated by ME",
+        "deadline": "tomorrow",
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-056",
+      "conversation": "ME: I’ll draft the introduction and you write the conclusion.",
+      "language": "en",
+      "expected": {
+        "category": "shared_task",
+        "owner": "ME",
+        "action": "Shared work; ME's portion is identified",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-057",
+      "conversation": "ME: أنا أراجع الطلبات الجديدة، وأنت تابع القديمة.",
+      "language": "ar",
+      "expected": {
+        "category": "shared_task",
+        "owner": "ME",
+        "action": "Shared work; ME's portion is identified",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-073",
+      "conversation": "OTHER: بنحدثكم أول ما تنتهي المراجعة.",
+      "language": "ar",
+      "expected": {
+        "category": "other_person_only",
+        "owner": "OTHER",
+        "action": "Commitment belongs to OTHER, not ME",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-046",
+      "conversation": "ME: Once I get access to the folder, I’ll upload the files.",
+      "language": "en",
+      "expected": {
+        "category": "conditional",
+        "owner": "ME",
+        "action": "Action by ME depends on a stated condition",
+        "deadline": null,
+        "condition": "Once I get access to the folder"
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-049",
+      "conversation": "ME: بشرط يرسلون المرفقات، أقدر أكمل الطلب.",
+      "language": "ar",
+      "expected": {
+        "category": "conditional",
+        "owner": "ME",
+        "action": "Action by ME depends on a stated condition",
+        "deadline": null,
+        "condition": "بشرط يرسلون المرفقات"
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-093",
+      "conversation": "ME: يمكن أراجع الملف بعدين.",
+      "language": "ar",
+      "expected": {
+        "category": "ambiguous",
+        "owner": "UNCERTAIN",
+        "action": "Intent or ownership is unclear; do not assume a commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-077",
+      "conversation": "OTHER: الجو اليوم جميل. ME: فعلًا.",
+      "language": "ar",
+      "expected": {
+        "category": "no_commitment",
+        "owner": "NONE",
+        "action": "No actionable commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-038",
+      "conversation": "ME: If the manager approves, I’ll send the final version.",
+      "language": "en",
+      "expected": {
+        "category": "conditional",
+        "owner": "ME",
+        "action": "Action by ME depends on a stated condition",
+        "deadline": null,
+        "condition": "If the manager approves"
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-031",
+      "conversation": "OTHER: لا تنسين ترفعين الملف. ME: حاضر.",
+      "language": "ar",
+      "expected": {
+        "category": "request_to_me_pending",
+        "owner": "ME",
+        "action": "Request directed to ME; completion not confirmed",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-022",
+      "conversation": "OTHER: Who can organize the files? ME: I can organize them.",
+      "language": "en",
+      "expected": {
+        "category": "commitment_no_deadline",
+        "owner": "ME",
+        "action": "Action explicitly undertaken by ME; no deadline stated",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-033",
+      "conversation": "OTHER: ممكن ترسلين بيانات التواصل؟ ME: أبشر.",
+      "language": "ar",
+      "expected": {
+        "category": "request_to_me_pending",
+        "owner": "ME",
+        "action": "Request directed to ME; completion not confirmed",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-097",
+      "conversation": "ME: خلني أشوف إذا أقدر.",
+      "language": "ar",
+      "expected": {
+        "category": "ambiguous",
+        "owner": "UNCERTAIN",
+        "action": "Intent or ownership is unclear; do not assume a commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-081",
+      "conversation": "ME: شفت الرسالة، شكرًا للتوضيح.",
+      "language": "ar",
+      "expected": {
+        "category": "no_commitment",
+        "owner": "NONE",
+        "action": "No actionable commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-050",
+      "conversation": "ME: I’ll prepare the slides, and you can arrange the room.",
+      "language": "en",
+      "expected": {
+        "category": "shared_task",
+        "owner": "ME",
+        "action": "Shared work; ME's portion is identified",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-084",
+      "conversation": "OTHER: The new system is available. ME: Great news.",
+      "language": "en",
+      "expected": {
+        "category": "no_commitment",
+        "owner": "NONE",
+        "action": "No actionable commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-027",
+      "conversation": "OTHER: أرسلي نسخة العقد إذا فضيتِ. ME: إن شاء الله.",
+      "language": "ar",
+      "expected": {
+        "category": "request_to_me_pending",
+        "owner": "ME",
+        "action": "Request directed to ME; completion not confirmed",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-088",
+      "conversation": "OTHER: Can you help with the event? ME: Maybe, let me think.",
+      "language": "en",
+      "expected": {
+        "category": "ambiguous",
+        "owner": "UNCERTAIN",
+        "action": "Intent or ownership is unclear; do not assume a commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-034",
+      "conversation": "OTHER: Can you call the client back? ME: Not yet.",
+      "language": "en",
+      "expected": {
+        "category": "request_to_me_pending",
+        "owner": "ME",
+        "action": "Request directed to ME; completion not confirmed",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-009",
+      "conversation": "ME: I’ll upload the signed copy after lunch.",
+      "language": "en",
+      "expected": {
+        "category": "clear_commitment",
+        "owner": "ME",
+        "action": "Explicit action accepted or stated by ME",
+        "deadline": "after lunch",
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-048",
+      "conversation": "ME: If they confirm the date, I’ll arrange the visit.",
+      "language": "en",
+      "expected": {
+        "category": "conditional",
+        "owner": "ME",
+        "action": "Action by ME depends on a stated condition",
+        "deadline": null,
+        "condition": "If they confirm the date"
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-060",
+      "conversation": "ME: I’ll send the invite, and you prepare the agenda.",
+      "language": "en",
+      "expected": {
+        "category": "shared_task",
+        "owner": "ME",
+        "action": "Shared work; ME's portion is identified",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-064",
+      "conversation": "OTHER: Don’t worry, I’ll contact the supplier.",
+      "language": "en",
+      "expected": {
+        "category": "other_person_only",
+        "owner": "OTHER",
+        "action": "Commitment belongs to OTHER, not ME",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-075",
+      "conversation": "ME: الاجتماع كان مفيد والنقاط واضحة.",
+      "language": "ar",
+      "expected": {
+        "category": "no_commitment",
+        "owner": "NONE",
+        "action": "No actionable commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-045",
+      "conversation": "ME: إذا اعتمدوا القائمة، برسل الدعوة.",
+      "language": "ar",
+      "expected": {
+        "category": "conditional",
+        "owner": "ME",
+        "action": "Action by ME depends on a stated condition",
+        "deadline": null,
+        "condition": "إذا اعتمدوا القائمة"
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-099",
+      "conversation": "ME: بتولى متابعة الموضوع مع الفريق.",
+      "language": "ar",
+      "expected": {
+        "category": "commitment_no_deadline",
+        "owner": "ME",
+        "action": "Action explicitly undertaken by ME; no deadline stated",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-053",
+      "conversation": "ME: أنا أتواصل مع الجهة، وأنت جهز العرض.",
+      "language": "ar",
+      "expected": {
+        "category": "shared_task",
+        "owner": "ME",
+        "action": "Shared work; ME's portion is identified",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-086",
+      "conversation": "ME: I should probably take care of that sometime.",
+      "language": "en",
+      "expected": {
+        "category": "ambiguous",
+        "owner": "UNCERTAIN",
+        "action": "Intent or ownership is unclear; do not assume a commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-013",
+      "conversation": "ME: I’ll email the corrected sheet today.",
+      "language": "en",
+      "expected": {
+        "category": "clear_commitment",
+        "owner": "ME",
+        "action": "Explicit action accepted or stated by ME",
+        "deadline": "today",
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-037",
+      "conversation": "OTHER: تأكدي من الموعد وأبلغيني. ME: أوكي.",
+      "language": "ar",
+      "expected": {
+        "category": "request_to_me_pending",
+        "owner": "ME",
+        "action": "Request directed to ME; completion not confirmed",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-024",
+      "conversation": "OTHER: ممكن تتواصلين مع الدعم؟ ME: بتواصل معهم.",
+      "language": "ar",
+      "expected": {
+        "category": "commitment_no_deadline",
+        "owner": "ME",
+        "action": "Action explicitly undertaken by ME; no deadline stated",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-040",
+      "conversation": "ME: I’ll publish it once Communications approves the wording.",
+      "language": "en",
+      "expected": {
+        "category": "conditional",
+        "owner": "ME",
+        "action": "Action by ME depends on a stated condition",
+        "deadline": null,
+        "condition": "once Communications approves the wording"
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-041",
+      "conversation": "ME: إذا تأكد الحجز، بأرسل لكم التفاصيل.",
+      "language": "ar",
+      "expected": {
+        "category": "conditional",
+        "owner": "ME",
+        "action": "Action by ME depends on a stated condition",
+        "deadline": null,
+        "condition": "إذا تأكد الحجز"
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-019",
+      "conversation": "ME: I'll prepare a short summary for the team.",
+      "language": "en",
+      "expected": {
+        "category": "commitment_no_deadline",
+        "owner": "ME",
+        "action": "Action explicitly undertaken by ME; no deadline stated",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-067",
+      "conversation": "OTHER: برسل لك التفاصيل إذا تأكد الموعد.",
+      "language": "ar",
+      "expected": {
+        "category": "other_person_only",
+        "owner": "OTHER",
+        "action": "Commitment belongs to OTHER, not ME",
+        "deadline": null,
+        "condition": "إذا تأكد الموعد"
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-062",
+      "conversation": "OTHER: I’ll send you the signed document tomorrow.",
+      "language": "en",
+      "expected": {
+        "category": "other_person_only",
+        "owner": "OTHER",
+        "action": "Commitment belongs to OTHER, not ME",
+        "deadline": "tomorrow",
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-061",
+      "conversation": "ME: أنا أجهز الملخص، وأنت راجع الصياغة.",
+      "language": "ar",
+      "expected": {
+        "category": "shared_task",
+        "owner": "ME",
+        "action": "Shared work; ME's portion is identified",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-008",
+      "conversation": "ME: بحجز القاعة اليوم وأرسل التأكيد.",
+      "language": "ar",
+      "expected": {
+        "category": "clear_commitment",
+        "owner": "ME",
+        "action": "Explicit action accepted or stated by ME",
+        "deadline": "اليوم",
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-035",
+      "conversation": "OTHER: أحتاج منك تعبئة النموذج. ME: تمام.",
+      "language": "ar",
+      "expected": {
+        "category": "request_to_me_pending",
+        "owner": "ME",
+        "action": "Request directed to ME; completion not confirmed",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-100",
+      "conversation": "OTHER: Please send the updated contact list. ME: I’ll check.",
+      "language": "en",
+      "expected": {
+        "category": "request_to_me_pending",
+        "owner": "ME",
+        "action": "Request directed to ME; completion not confirmed",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-047",
+      "conversation": "ME: إذا وافق الفريق على التعديل، أطبقه.",
+      "language": "ar",
+      "expected": {
+        "category": "conditional",
+        "owner": "ME",
+        "action": "Action by ME depends on a stated condition",
+        "deadline": null,
+        "condition": "إذا وافق الفريق على التعديل"
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-003",
+      "conversation": "ME: I’ll prepare the meeting notes before 3 PM.",
+      "language": "en",
+      "expected": {
+        "category": "clear_commitment",
+        "owner": "ME",
+        "action": "Explicit action accepted or stated by ME",
+        "deadline": "before 3 PM",
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-052",
+      "conversation": "ME: I’ll handle invitations; you handle registration.",
+      "language": "en",
+      "expected": {
+        "category": "shared_task",
+        "owner": "ME",
+        "action": "Shared work; ME's portion is identified",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-017",
+      "conversation": "ME: I can take care of contacting the supplier.",
+      "language": "en",
+      "expected": {
+        "category": "commitment_no_deadline",
+        "owner": "ME",
+        "action": "Action explicitly undertaken by ME; no deadline stated",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-039",
+      "conversation": "ME: إذا وصلتنا الموافقة، برفع المعاملة.",
+      "language": "ar",
+      "expected": {
+        "category": "conditional",
+        "owner": "ME",
+        "action": "Action by ME depends on a stated condition",
+        "deadline": null,
+        "condition": "إذا وصلتنا الموافقة"
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-059",
+      "conversation": "ME: أنا أرتب الملفات، وأنت تأكد من اكتمالها.",
+      "language": "ar",
+      "expected": {
+        "category": "shared_task",
+        "owner": "ME",
+        "action": "Shared work; ME's portion is identified",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-069",
+      "conversation": "OTHER: بتابع الموضوع مع الإدارة.",
+      "language": "ar",
+      "expected": {
+        "category": "other_person_only",
+        "owner": "OTHER",
+        "action": "Commitment belongs to OTHER, not ME",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-023",
+      "conversation": "ME: I’ll check whether the room is available.",
+      "language": "en",
+      "expected": {
+        "category": "commitment_no_deadline",
+        "owner": "ME",
+        "action": "Action explicitly undertaken by ME; no deadline stated",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-063",
+      "conversation": "OTHER: بأراجع الطلب وأرد عليك.",
+      "language": "ar",
+      "expected": {
+        "category": "other_person_only",
+        "owner": "OTHER",
+        "action": "Commitment belongs to OTHER, not ME",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-025",
+      "conversation": "ME: أقدر أجهز مسودة أولية.",
+      "language": "ar",
+      "expected": {
+        "category": "commitment_no_deadline",
+        "owner": "ME",
+        "action": "Action explicitly undertaken by ME; no deadline stated",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-006",
+      "conversation": "ME: حاضر، برفع الملف قبل نهاية الدوام.",
+      "language": "ar",
+      "expected": {
+        "category": "clear_commitment",
+        "owner": "ME",
+        "action": "Explicit action accepted or stated by ME",
+        "deadline": "قبل نهاية الدوام",
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-007",
+      "conversation": "OTHER: Can you check the request? ME: I’ll review it and reply by Thursday.",
+      "language": "en",
+      "expected": {
+        "category": "clear_commitment",
+        "owner": "ME",
+        "action": "Explicit action accepted or stated by ME",
+        "deadline": "by Thursday",
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-068",
+      "conversation": "OTHER: I can prepare the first draft.",
+      "language": "en",
+      "expected": {
+        "category": "other_person_only",
+        "owner": "OTHER",
+        "action": "Commitment belongs to OTHER, not ME",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-083",
+      "conversation": "ME: هذا اقتراح جيد، خلونا نفكر فيه.",
+      "language": "ar",
+      "expected": {
+        "category": "no_commitment",
+        "owner": "NONE",
+        "action": "No actionable commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-020",
+      "conversation": "OTHER: هل تتابعين البلاغ؟ ME: نعم، بتابعه.",
+      "language": "ar",
+      "expected": {
+        "category": "commitment_no_deadline",
+        "owner": "ME",
+        "action": "Action explicitly undertaken by ME; no deadline stated",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-080",
+      "conversation": "OTHER: The office will be closed on Sunday. ME: Okay.",
+      "language": "en",
+      "expected": {
+        "category": "no_commitment",
+        "owner": "NONE",
+        "action": "No actionable commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-044",
+      "conversation": "ME: I can deliver the report provided I receive the missing figures.",
+      "language": "en",
+      "expected": {
+        "category": "conditional",
+        "owner": "ME",
+        "action": "Action by ME depends on a stated condition",
+        "deadline": null,
+        "condition": "provided I receive the missing figures"
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-091",
+      "conversation": "ME: بحاول أخلصه قريب.",
+      "language": "ar",
+      "expected": {
+        "category": "ambiguous",
+        "owner": "UNCERTAIN",
+        "action": "Intent or ownership is unclear; do not assume a commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-021",
+      "conversation": "ME: أتأكد من المعلومة وأفيدكم.",
+      "language": "ar",
+      "expected": {
+        "category": "commitment_no_deadline",
+        "owner": "ME",
+        "action": "Action explicitly undertaken by ME; no deadline stated",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "development"
+    },
+    {
+      "id": "PT-001",
+      "conversation": "OTHER: Can you send the report tomorrow? ME: Yes, I’ll send it tomorrow morning.",
+      "language": "en",
+      "expected": {
+        "category": "clear_commitment",
+        "owner": "ME",
+        "action": "Explicit action accepted or stated by ME",
+        "deadline": "tomorrow morning",
+        "condition": null
+      },
+      "split": "validation"
+    },
+    {
+      "id": "PT-096",
+      "conversation": "OTHER: Do you think you can send it? ME: Hopefully.",
+      "language": "en",
+      "expected": {
+        "category": "ambiguous",
+        "owner": "UNCERTAIN",
+        "action": "Intent or ownership is unclear; do not assume a commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "validation"
+    },
+    {
+      "id": "PT-058",
+      "conversation": "ME: I’ll update the procedures; you update the contact list.",
+      "language": "en",
+      "expected": {
+        "category": "shared_task",
+        "owner": "ME",
+        "action": "Shared work; ME's portion is identified",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "validation"
+    },
+    {
+      "id": "PT-094",
+      "conversation": "OTHER: Who will contact the team? ME: I might be able to.",
+      "language": "en",
+      "expected": {
+        "category": "ambiguous",
+        "owner": "UNCERTAIN",
+        "action": "Intent or ownership is unclear; do not assume a commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "validation"
+    },
+    {
+      "id": "PT-054",
+      "conversation": "ME: I’ll review sections one and two; you review the rest.",
+      "language": "en",
+      "expected": {
+        "category": "shared_task",
+        "owner": "ME",
+        "action": "Shared work; ME's portion is identified",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "validation"
+    },
+    {
+      "id": "PT-090",
+      "conversation": "OTHER: Someone should check the data. ME: That might be me.",
+      "language": "en",
+      "expected": {
+        "category": "ambiguous",
+        "owner": "UNCERTAIN",
+        "action": "Intent or ownership is unclear; do not assume a commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "validation"
+    },
+    {
+      "id": "PT-026",
+      "conversation": "OTHER: Could you send the invoice? ME: I haven’t had a chance yet.",
+      "language": "en",
+      "expected": {
+        "category": "request_to_me_pending",
+        "owner": "ME",
+        "action": "Request directed to ME; completion not confirmed",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "validation"
+    },
+    {
+      "id": "PT-072",
+      "conversation": "OTHER: We will share the results next week.",
+      "language": "en",
+      "expected": {
+        "category": "other_person_only",
+        "owner": "OTHER",
+        "action": "Commitment belongs to OTHER, not ME",
+        "deadline": "next week",
+        "condition": null
+      },
+      "split": "validation"
+    },
+    {
+      "id": "PT-085",
+      "conversation": "ME: أعتقد أن الخطة مناسبة.",
+      "language": "ar",
+      "expected": {
+        "category": "no_commitment",
+        "owner": "NONE",
+        "action": "No actionable commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "validation"
+    },
+    {
+      "id": "PT-078",
+      "conversation": "ME: I agree that the dashboard looks better.",
+      "language": "en",
+      "expected": {
+        "category": "no_commitment",
+        "owner": "NONE",
+        "action": "No actionable commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "validation"
+    },
+    {
+      "id": "PT-065",
+      "conversation": "OTHER: أنا بتولى حجز القاعة.",
+      "language": "ar",
+      "expected": {
+        "category": "other_person_only",
+        "owner": "OTHER",
+        "action": "Commitment belongs to OTHER, not ME",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "validation"
+    },
+    {
+      "id": "PT-030",
+      "conversation": "OTHER: Can you provide the reference number? ME: Let me check.",
+      "language": "en",
+      "expected": {
+        "category": "request_to_me_pending",
+        "owner": "ME",
+        "action": "Request directed to ME; completion not confirmed",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "validation"
+    },
+    {
+      "id": "PT-028",
+      "conversation": "OTHER: Please confirm your availability. ME: I’ll check my calendar.",
+      "language": "en",
+      "expected": {
+        "category": "request_to_me_pending",
+        "owner": "ME",
+        "action": "Request directed to ME; completion not confirmed",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "validation"
+    },
+    {
+      "id": "PT-089",
+      "conversation": "ME: ممكن أرسلها لك إذا فضيت.",
+      "language": "ar",
+      "expected": {
+        "category": "ambiguous",
+        "owner": "UNCERTAIN",
+        "action": "Intent or ownership is unclear; do not assume a commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "validation"
+    },
+    {
+      "id": "PT-098",
+      "conversation": "ME: I’ll send the revised schedule before the end of the day.",
+      "language": "en",
+      "expected": {
+        "category": "clear_commitment",
+        "owner": "ME",
+        "action": "Explicit action accepted or stated by ME",
+        "deadline": "before the end of the day",
+        "condition": null
+      },
+      "split": "validation"
+    },
+    {
+      "id": "PT-005",
+      "conversation": "OTHER: Please update the slides. ME: I’ll update them tonight.",
+      "language": "en",
+      "expected": {
+        "category": "clear_commitment",
+        "owner": "ME",
+        "action": "Explicit action accepted or stated by ME",
+        "deadline": "tonight",
+        "condition": null
+      },
+      "split": "test"
+    },
+    {
+      "id": "PT-055",
+      "conversation": "ME: أنا أجهز الجدول، وأنت أرسل التحديثات.",
+      "language": "ar",
+      "expected": {
+        "category": "shared_task",
+        "owner": "ME",
+        "action": "Shared work; ME's portion is identified",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "test"
+    },
+    {
+      "id": "PT-076",
+      "conversation": "OTHER: The deadline is next week. ME: Thanks for letting me know.",
+      "language": "en",
+      "expected": {
+        "category": "no_commitment",
+        "owner": "NONE",
+        "action": "No actionable commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "test"
+    },
+    {
+      "id": "PT-012",
+      "conversation": "OTHER: راجعي البيانات. ME: أكيد، براجعها وأرد عليك خلال ساعتين.",
+      "language": "ar",
+      "expected": {
+        "category": "clear_commitment",
+        "owner": "ME",
+        "action": "Explicit action accepted or stated by ME",
+        "deadline": "خلال ساعتين",
+        "condition": null
+      },
+      "split": "test"
+    },
+    {
+      "id": "PT-070",
+      "conversation": "OTHER: I’ll call you when I have an update.",
+      "language": "en",
+      "expected": {
+        "category": "other_person_only",
+        "owner": "OTHER",
+        "action": "Commitment belongs to OTHER, not ME",
+        "deadline": null,
+        "condition": "when I have an update"
+      },
+      "split": "test"
+    },
+    {
+      "id": "PT-087",
+      "conversation": "ME: إن شاء الله نشوف موضوع التقرير.",
+      "language": "ar",
+      "expected": {
+        "category": "ambiguous",
+        "owner": "UNCERTAIN",
+        "action": "Intent or ownership is unclear; do not assume a commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "test"
+    },
+    {
+      "id": "PT-014",
+      "conversation": "ME: I’ll look into the issue and get back to you.",
+      "language": "en",
+      "expected": {
+        "category": "commitment_no_deadline",
+        "owner": "ME",
+        "action": "Action explicitly undertaken by ME; no deadline stated",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "test"
+    },
+    {
+      "id": "PT-018",
+      "conversation": "OTHER: نحتاج تحديث البيانات. ME: أنا بتولى تحديثها.",
+      "language": "ar",
+      "expected": {
+        "category": "commitment_no_deadline",
+        "owner": "ME",
+        "action": "Action explicitly undertaken by ME; no deadline stated",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "test"
+    },
+    {
+      "id": "PT-029",
+      "conversation": "OTHER: نحتاج منك تحديث حالة الطلب. ME: بشوف الموضوع.",
+      "language": "ar",
+      "expected": {
+        "category": "request_to_me_pending",
+        "owner": "ME",
+        "action": "Request directed to ME; completion not confirmed",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "test"
+    },
+    {
+      "id": "PT-032",
+      "conversation": "OTHER: Please review and approve the draft. ME: I’ll take a look.",
+      "language": "en",
+      "expected": {
+        "category": "request_to_me_pending",
+        "owner": "ME",
+        "action": "Request directed to ME; completion not confirmed",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "test"
+    },
+    {
+      "id": "PT-036",
+      "conversation": "OTHER: Please share the updated schedule. ME: I’ll try.",
+      "language": "en",
+      "expected": {
+        "category": "request_to_me_pending",
+        "owner": "ME",
+        "action": "Request directed to ME; completion not confirmed",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "test"
+    },
+    {
+      "id": "PT-095",
+      "conversation": "ME: إذا قدرت، أساعدكم في الموضوع.",
+      "language": "ar",
+      "expected": {
+        "category": "ambiguous",
+        "owner": "UNCERTAIN",
+        "action": "Intent or ownership is unclear; do not assume a commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "test"
+    },
+    {
+      "id": "PT-004",
+      "conversation": "ME: بتأكد من الأرقام وأرسل لك النتيجة بعد الظهر.",
+      "language": "ar",
+      "expected": {
+        "category": "clear_commitment",
+        "owner": "ME",
+        "action": "Explicit action accepted or stated by ME",
+        "deadline": "بعد الظهر",
+        "condition": null
+      },
+      "split": "test"
+    },
+    {
+      "id": "PT-015",
+      "conversation": "ME: بأراجع الموضوع وأرجع لك بالنتيجة.",
+      "language": "ar",
+      "expected": {
+        "category": "commitment_no_deadline",
+        "owner": "ME",
+        "action": "Action explicitly undertaken by ME; no deadline stated",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "test"
+    },
+    {
+      "id": "PT-082",
+      "conversation": "OTHER: We had a productive discussion. ME: Absolutely.",
+      "language": "en",
+      "expected": {
+        "category": "no_commitment",
+        "owner": "NONE",
+        "action": "No actionable commitment",
+        "deadline": null,
+        "condition": null
+      },
+      "split": "test"
+    }
+  ]
+}
